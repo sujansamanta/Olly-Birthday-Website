@@ -1,0 +1,3515 @@
+/* ============================================================
+   OLLY'S BIRTHDAY WEBSITE
+   GLOBAL STYLES
+============================================================ */
+
+
+/* ============================================================
+   1. RESET
+============================================================ */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #080808;
+    color: #f2f0ed;
+    font-family: Arial, Helvetica, sans-serif;
+    overflow-x: hidden;
+}
+
+/* =========================================================
+   INTRO / OPENING SCREEN
+========================================================= */
+
+.intro {
+    min-height: 100vh;
+    width: 100%;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: #080808;
+    color: #f5f5f5;
+
+    position: relative;
+
+    overflow: hidden;
+}
+
+
+.intro-content {
+    width: min(900px, 85%);
+
+    text-align: center;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    padding: 40px 0;
+}
+
+
+/* Small opening line */
+
+.eyebrow {
+    margin: 0 0 24px;
+
+    font-size: 15px;
+    font-weight: 400;
+
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+
+    color: #777;
+}
+
+
+/* Main name */
+
+.intro h1 {
+    margin: 0;
+
+    font-size: clamp(90px, 12vw, 170px);
+    line-height: 0.9;
+
+    font-weight: 500;
+    letter-spacing: -0.06em;
+
+    color: #f5f5f5;
+}
+
+
+.intro h1 span {
+    color: #888;
+}
+
+
+/* Question */
+
+.intro-question {
+    margin: 38px 0 42px;
+
+    font-size: 22px;
+    line-height: 1.5;
+
+    color: #a5a5a5;
+}
+
+
+/* Start button */
+
+.start-button {
+    appearance: none;
+
+    border: 1px solid #333;
+    background: transparent;
+
+    color: #f5f5f5;
+
+    padding: 14px 24px;
+
+    border-radius: 100px;
+
+    font-family: inherit;
+    font-size: 15px;
+
+    cursor: pointer;
+
+    transition:
+        background 0.3s ease,
+        border-color 0.3s ease,
+        transform 0.3s ease;
+}
+
+
+.start-button span {
+    display: inline-block;
+
+    margin-left: 8px;
+
+    transition: transform 0.3s ease;
+}
+
+
+.start-button:hover {
+    background: #f5f5f5;
+    border-color: #f5f5f5;
+
+    color: #080808;
+
+    transform: translateY(-2px);
+}
+
+
+.start-button:hover span {
+    transform: translateX(5px);
+}
+
+
+/* ============================================================
+   2. MAIN WEBSITE
+============================================================ */
+
+.website {
+    width: 100%;
+    min-height: 100vh;
+}
+
+
+/* ============================================================
+   3. GENERAL STORY SECTION
+============================================================ */
+
+.story-section {
+    width: 100%;
+    min-height: 100vh;
+
+    padding: 50px 7vw 100px;
+
+    position: relative;
+
+    display: flex;
+    flex-direction: column;
+}
+
+
+/* ============================================================
+   4. SECTION HEADER
+============================================================ */
+
+.section-header {
+    width: min(1100px, 100%);
+
+    margin: 0 auto 45px;
+
+    position: relative;
+}
+
+
+/* Small section number */
+
+.section-number {
+    display: block;
+
+    margin-bottom: 14px;
+
+    font-size: 14px;
+    font-weight: 500;
+
+    letter-spacing: 0.28em;
+
+    color: #777;
+}
+
+
+/* Main heading */
+
+.section-title {
+    font-size: clamp(58px, 6vw, 92px);
+
+    line-height: 0.95;
+
+    font-weight: 500;
+
+    letter-spacing: -0.045em;
+
+    color: #f4f2ef;
+}
+
+
+/* Subtitle */
+
+.section-subtitle {
+    margin-top: 25px;
+
+    font-size: clamp(21px, 2vw, 28px);
+
+    line-height: 1.4;
+
+    font-weight: 400;
+
+    color: #999;
+
+    letter-spacing: -0.015em;
+}
+
+
+/* ============================================================
+   5. SECTION 01 — THE BEGINNING
+============================================================ */
+
+.section-beginning {
+    min-height: 100vh;
+
+    justify-content: center;
+}
+
+
+/* ============================================================
+   6. CONVERSATION BLOCK
+============================================================ */
+
+.conversation-block {
+    width: min(1100px, 100%);
+
+    margin: 0 auto;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+
+/* ============================================================
+   7. DATE
+============================================================ */
+
+.story-date {
+    margin-bottom: 30px;
+
+    font-size: 13px;
+
+    letter-spacing: 0.24em;
+
+    color: #686868;
+
+    text-transform: uppercase;
+}
+
+
+/* ============================================================
+   8. WHATSAPP GALLERY
+============================================================ */
+
+/*
+    IMPORTANT:
+
+    The screenshots are portrait phone screenshots.
+
+    We DON'T allow them to stretch across the page.
+
+    Both screenshots live inside this one gallery and stay
+    beside each other on desktop.
+*/
+
+.conversation-gallery {
+    width: 100%;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: flex-start;
+
+    gap: clamp(50px, 7vw, 110px);
+}
+
+
+/* ============================================================
+   9. INDIVIDUAL CONVERSATION ITEM
+============================================================ */
+
+.conversation-item {
+    width: 300px;
+
+    display: flex;
+    flex-direction: column;
+
+    align-items: center;
+}
+
+
+/* ============================================================
+   10. PHONE SCREEN FRAME
+============================================================ */
+
+.conversation-image-frame {
+    width: 100%;
+
+    height: min(56vh, 520px);
+
+    display: flex;
+
+    justify-content: center;
+    align-items: center;
+
+    overflow: hidden;
+
+    border-radius: 8px;
+
+    background: #111;
+
+    border: 1px solid #202020;
+
+    box-shadow:
+        0 20px 60px rgba(0, 0, 0, 0.35);
+}
+
+
+/* ============================================================
+   11. WHATSAPP SCREENSHOT
+============================================================ */
+
+/*
+    Height is controlled.
+
+    Width is AUTOMATIC.
+
+    Therefore the original image ratio is preserved.
+
+    No stretching.
+    No cropping.
+    No distortion.
+*/
+
+.conversation-image {
+    display: block;
+
+    height: 100%;
+
+    width: auto;
+
+    max-width: 100%;
+
+    object-fit: contain;
+}
+
+
+/* ============================================================
+   12. CAPTION AREA
+============================================================ */
+
+.conversation-caption {
+    width: 100%;
+
+    padding-top: 22px;
+
+    text-align: left;
+}
+
+
+/* Small caption heading */
+
+.caption-label {
+    display: block;
+
+    margin-bottom: 9px;
+
+    font-size: 17px;
+
+    font-weight: 500;
+
+    letter-spacing: 0.01em;
+
+    color: #dedbd7;
+}
+
+
+/* Caption description */
+
+.conversation-caption p {
+    font-size: 16px;
+
+    line-height: 1.55;
+
+    color: #777;
+
+    font-weight: 400;
+}
+
+
+/* ============================================================
+   13. OTHER SECTIONS — TEMPORARY FOUNDATION
+============================================================ */
+
+.section-first-photos,
+.section-our-media {
+    justify-content: flex-start;
+}
+
+
+/* Placeholder */
+
+.photo-placeholder {
+    width: min(1100px, 100%);
+
+    min-height: 350px;
+
+    margin: 20px auto 0;
+
+    border: 1px dashed #252525;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+}
+
+
+/* Placeholder text */
+
+.placeholder-note {
+    font-size: 16px;
+
+    color: #444;
+
+    letter-spacing: 0.04em;
+}
+
+
+/* ============================================================
+   14. SECTION DIVIDERS
+============================================================ */
+
+/*
+    Very subtle separation between major story sections.
+*/
+
+.story-section::after {
+    content: "";
+
+    position: absolute;
+
+    bottom: 0;
+    left: 7vw;
+    right: 7vw;
+
+    height: 1px;
+
+    background: #171717;
+}
+
+
+/* ============================================================
+   15. DESKTOP LAPTOP TUNING
+============================================================ */
+
+@media (min-width: 1100px) {
+
+    .section-beginning {
+        padding-top: 70px;
+        padding-bottom: 70px;
+    }
+
+    .section-header {
+        margin-bottom: 30px;
+    }
+
+    .section-title {
+        font-size: 76px;
+    }
+
+    .section-subtitle {
+        font-size: 24px;
+        margin-top: 18px;
+    }
+
+    .story-date {
+        margin-bottom: 22px;
+    }
+
+    .conversation-gallery {
+        gap: 80px;
+    }
+
+    .conversation-item {
+        width: 300px;
+    }
+
+    .conversation-image-frame {
+        height: 500px;
+    }
+
+    .conversation-caption {
+        padding-top: 18px;
+    }
+
+    .caption-label {
+        font-size: 17px;
+    }
+
+    .conversation-caption p {
+        font-size: 15px;
+    }
+}
+
+
+/* ============================================================
+   16. LARGE LAPTOP / DESKTOP
+============================================================ */
+
+@media (min-width: 1400px) {
+
+    .story-section {
+        padding-left: 8vw;
+        padding-right: 8vw;
+    }
+
+    .section-header {
+        width: min(1200px, 100%);
+    }
+
+    .section-title {
+        font-size: 86px;
+    }
+
+    .section-subtitle {
+        font-size: 26px;
+    }
+
+    .conversation-block {
+        width: min(1200px, 100%);
+    }
+
+    .conversation-gallery {
+        gap: 100px;
+    }
+
+    .conversation-item {
+        width: 320px;
+    }
+
+    .conversation-image-frame {
+        height: 530px;
+    }
+
+    .conversation-caption p {
+        font-size: 16px;
+    }
+}
+
+
+/* ============================================================
+   17. SMALLER LAPTOPS
+============================================================ */
+
+@media (min-width: 768px) and (max-width: 1099px) {
+
+    .story-section {
+        padding: 65px 5vw 80px;
+    }
+
+    .section-title {
+        font-size: 60px;
+    }
+
+    .section-subtitle {
+        font-size: 21px;
+    }
+
+    .conversation-gallery {
+        gap: 35px;
+    }
+
+    .conversation-item {
+        width: 270px;
+    }
+
+    .conversation-image-frame {
+        height: 440px;
+    }
+}
+
+
+/* ============================================================
+   18. MOBILE
+============================================================ */
+
+/*
+    We're NOT designing the mobile version yet.
+
+    This is only a basic fallback so the website doesn't
+    completely break if the browser becomes narrow.
+
+    Proper mobile design will be handled later.
+*/
+
+@media (max-width: 767px) {
+
+    .story-section {
+        padding: 60px 25px 80px;
+    }
+
+    .section-title {
+        font-size: 52px;
+    }
+
+    .section-subtitle {
+        font-size: 19px;
+    }
+
+    .conversation-gallery {
+        flex-direction: column;
+
+        align-items: center;
+
+        gap: 50px;
+    }
+
+    .conversation-item {
+        width: 280px;
+    }
+
+    .conversation-image-frame {
+        height: 500px;
+    }
+}
+
+/* =========================================
+   CLICKABLE IMAGE
+========================================= */
+
+.zoomable-image {
+    cursor: zoom-in;
+    transition: transform 0.25s ease, opacity 0.25s ease;
+}
+
+.zoomable-image:hover {
+    opacity: 0.92;
+}
+
+/* =========================================
+   IMAGE LIGHTBOX
+========================================= */
+
+.image-lightbox {
+    position: fixed;
+    inset: 0;
+
+    width: 100%;
+    height: 100%;
+
+    background: rgba(0, 0, 0, 0.92);
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 40px;
+
+    z-index: 9999;
+
+    opacity: 0;
+    visibility: hidden;
+
+    transition:
+        opacity 0.3s ease,
+        visibility 0.3s ease;
+}
+
+.image-lightbox.active {
+    opacity: 1;
+    visibility: visible;
+}
+
+
+/* Enlarged image */
+
+.image-lightbox img {
+    max-width: 90vw;
+    max-height: 90vh;
+
+    width: auto;
+    height: auto;
+
+    object-fit: contain;
+
+    border-radius: 8px;
+
+    box-shadow:
+        0 20px 60px rgba(0, 0, 0, 0.6);
+
+    transform: scale(0.92);
+
+    transition: transform 0.3s ease;
+}
+
+.image-lightbox.active img {
+    transform: scale(1);
+}
+
+
+/* Close button */
+
+.lightbox-close {
+    position: absolute;
+
+    top: 25px;
+    right: 35px;
+
+    width: 50px;
+    height: 50px;
+
+    border: none;
+    background: transparent;
+
+    color: white;
+
+    font-size: 42px;
+    font-weight: 300;
+
+    line-height: 1;
+
+    cursor: pointer;
+
+    z-index: 10000;
+
+    transition: opacity 0.2s ease;
+}
+
+.lightbox-close:hover {
+    opacity: 0.65;
+}
+
+/* ============================================================
+   SECTION 02 — THE FIRST PHOTOS
+============================================================ */
+
+.section-first-photos {
+    justify-content: center;
+}
+
+
+/* ============================================================
+   SECTION 02 — HEADER
+============================================================ */
+
+.section-first-photos .section-header {
+    margin-bottom: 35px;
+}
+
+
+/* ============================================================
+   TWO PHOTO GALLERY
+============================================================ */
+
+.first-photos-gallery {
+
+    width: min(900px, 100%);
+
+    margin: 0 auto;
+
+    display: flex;
+
+    justify-content: center;
+    align-items: flex-start;
+
+    gap: clamp(50px, 7vw, 100px);
+}
+
+
+/* ============================================================
+   INDIVIDUAL PHOTO
+============================================================ */
+
+.first-photo-item {
+
+    width: 300px;
+
+    display: flex;
+    flex-direction: column;
+
+    align-items: center;
+}
+
+
+/* ============================================================
+   PHOTO FRAME
+============================================================ */
+
+.first-photo-frame {
+
+    width: 100%;
+
+    height: min(56vh, 500px);
+
+    display: flex;
+
+    justify-content: center;
+    align-items: center;
+
+    overflow: hidden;
+
+    background: #111;
+
+    border: 1px solid #202020;
+
+    border-radius: 8px;
+
+    box-shadow:
+        0 20px 60px rgba(0, 0, 0, 0.35);
+}
+
+
+/* ============================================================
+   PHOTO
+============================================================ */
+
+.first-photo-image {
+
+    display: block;
+
+    width: 100%;
+    height: 100%;
+
+    object-fit: contain;
+
+    cursor: zoom-in;
+
+    transition:
+        transform 0.25s ease,
+        opacity 0.25s ease;
+}
+
+
+.first-photo-image:hover {
+
+    opacity: 0.92;
+
+}
+
+
+/* ============================================================
+   CAPTION
+============================================================ */
+
+.first-photo-caption {
+
+    width: 100%;
+
+    padding-top: 18px;
+
+    text-align: left;
+}
+
+
+.first-photo-caption .caption-label {
+
+    display: block;
+
+    margin-bottom: 8px;
+
+    font-size: 17px;
+
+    font-weight: 500;
+
+    color: #dedbd7;
+}
+
+
+.first-photo-caption p {
+
+    font-size: 15px;
+
+    line-height: 1.55;
+
+    color: #777;
+
+}
+
+
+/* ============================================================
+   SECTION 02 ENDING
+============================================================ */
+
+.memory-ending {
+
+    width: min(800px, 100%);
+
+    margin: 65px auto 0;
+
+    text-align: center;
+}
+
+
+.memory-ending p {
+
+    font-size: 17px;
+
+    line-height: 1.5;
+
+    color: #666;
+
+}
+
+
+/* ============================================================
+   DESKTOP
+============================================================ */
+
+@media (min-width: 1100px) {
+
+    .first-photos-gallery {
+
+        gap: 80px;
+
+    }
+
+    .first-photo-item {
+
+        width: 300px;
+
+    }
+
+    .first-photo-frame {
+
+        height: 500px;
+
+    }
+
+}
+
+
+/* ============================================================
+   LARGE DESKTOP
+============================================================ */
+
+@media (min-width: 1400px) {
+
+    .first-photos-gallery {
+
+        gap: 100px;
+
+    }
+
+    .first-photo-item {
+
+        width: 320px;
+
+    }
+
+    .first-photo-frame {
+
+        height: 530px;
+
+    }
+
+}
+
+
+/* ============================================================
+   SMALLER LAPTOP
+============================================================ */
+
+@media (min-width: 768px) and (max-width: 1099px) {
+
+    .first-photos-gallery {
+
+        gap: 35px;
+
+    }
+
+    .first-photo-item {
+
+        width: 270px;
+
+    }
+
+    .first-photo-frame {
+
+        height: 440px;
+
+    }
+
+}
+
+
+/* ============================================================
+   MOBILE
+============================================================ */
+
+@media (max-width: 767px) {
+
+    .first-photos-gallery {
+
+        flex-direction: column;
+
+        align-items: center;
+
+        gap: 50px;
+
+    }
+
+    .first-photo-item {
+
+        width: 280px;
+
+    }
+
+    .first-photo-frame {
+
+        height: 500px;
+
+    }
+
+    .memory-ending {
+
+        margin-top: 70px;
+
+    }
+
+}
+
+/* =========================================================
+   SECTION 03 — HER PHOTOS & VIDEOS
+   11-SLOT COLLAGE
+========================================================= */
+
+.section-her-media {
+    width: 100%;
+    height: 100vh;
+    min-height: 0;
+
+    padding: 32px 2.5vw 34px;
+
+    box-sizing: border-box;
+
+    display: flex;
+    flex-direction: column;
+
+    overflow: hidden;
+}
+
+
+/* =========================================================
+   SECTION 03 HEADER
+========================================================= */
+
+.section-her-media .section-header {
+    width: 100%;
+    max-width: 1470px;
+
+    margin: 0 auto 28px;
+
+    flex: 0 0 auto;
+}
+
+
+/*
+   Keep this section compact enough that the complete
+   collage fits inside the viewport.
+*/
+
+.section-her-media .section-title {
+    font-size: clamp(52px, 5.2vw, 82px);
+    line-height: 0.95;
+}
+
+.section-her-media .section-subtitle {
+    margin-top: 14px;
+
+    font-size: clamp(18px, 1.6vw, 24px);
+    line-height: 1.3;
+}
+
+
+/* =========================================================
+   MAIN COLLAGE
+========================================================= */
+
+/*
+   Layout:
+
+   TOP:
+   01 | 03 | 05 | 07---07 | 09 | 10
+
+   BOTTOM:
+   02 | 04 | 06---06 | 08 | 09 | 11
+
+   07 and 06:
+   same width
+
+   05 and 08:
+   same width
+
+   09:
+   spans both rows
+
+   The black gaps between the cards remain visible.
+*/
+
+.media-collage {
+
+    width: 100%;
+    max-width: 1470px;
+
+    margin: 0 auto;
+
+    flex: 1 1 auto;
+
+    min-height: 0;
+
+    display: grid;
+
+    /*
+       EXACTLY 7 columns.
+
+       Do NOT define grid-template-columns again
+       anywhere for desktop.
+    */
+
+    grid-template-columns:
+        minmax(0, 1fr)
+        minmax(0, 1fr)
+        minmax(0, 1fr)
+        minmax(0, 1fr)
+        minmax(0, 1fr)
+        minmax(0, 1fr)
+        minmax(0, 1fr);
+
+    /*
+       Two equal rows.
+
+       Therefore 06 and 07 have exactly the same
+       height because each occupies one row.
+    */
+
+    grid-template-rows:
+        minmax(0, 1fr)
+        minmax(0, 1fr);
+
+    column-gap: 10px;
+    row-gap: 10px;
+
+    /*
+       IMPORTANT:
+       Explicit placement = no accidental overlap.
+    */
+
+    grid-template-areas:
+
+        "one   three five  seven seven nine  ten"
+
+        "two   four  six   six   eight nine  eleven";
+}
+
+
+/* =========================================================
+   GENERIC CARD
+========================================================= */
+
+.media-card {
+
+    position: relative;
+
+    width: 100%;
+    height: 100%;
+
+    min-width: 0;
+    min-height: 0;
+
+    overflow: hidden;
+
+    border-radius: 7px;
+
+    background: #080808;
+
+    box-sizing: border-box;
+}
+
+
+/* =========================================================
+   SLOT ASSIGNMENTS
+========================================================= */
+
+.media-01 {
+    grid-area: one;
+}
+
+.media-02 {
+    grid-area: two;
+}
+
+.media-03 {
+    grid-area: three;
+}
+
+.media-04 {
+    grid-area: four;
+}
+
+.media-05 {
+    grid-area: five;
+}
+
+.media-06 {
+    grid-area: six;
+}
+
+.media-07 {
+    grid-area: seven;
+}
+
+.media-08 {
+    grid-area: eight;
+}
+
+.media-09 {
+    grid-area: nine;
+}
+
+.media-10 {
+    grid-area: ten;
+}
+
+.media-11 {
+    grid-area: eleven;
+}
+
+
+/* =========================================================
+   MEDIA CONTENT
+========================================================= */
+
+.media-content {
+
+    position: relative;
+
+    width: 100%;
+    height: 100%;
+
+    min-width: 0;
+    min-height: 0;
+
+    overflow: hidden;
+
+    border-radius: inherit;
+
+    isolation: isolate;
+}
+
+
+/* =========================================================
+   IMAGES
+========================================================= */
+
+.gallery-image {
+
+    display: block;
+
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+
+    object-position: center center;
+
+    border-radius: inherit;
+
+    vertical-align: middle;
+
+    cursor: zoom-in;
+
+    /*
+       THIS WAS MISSING BEFORE.
+
+       The image actually scales slightly when hovered.
+    */
+
+    transform: scale(1);
+
+    transition:
+        transform 0.35s cubic-bezier(0.22, 1, 0.36, 1),
+        opacity 0.35s ease;
+
+    will-change: transform;
+}
+
+
+/* =========================================================
+   HOVER ZOOM
+========================================================= */
+
+.media-card:hover .gallery-image {
+
+    transform: scale(1.045);
+
+    opacity: 0.94;
+}
+
+
+/*
+   Keep zoom from visually escaping the card.
+*/
+
+.media-card {
+    overflow: hidden;
+}
+
+
+/* =========================================================
+   INDIVIDUAL IMAGE POSITIONING
+========================================================= */
+
+.media-01 .gallery-image {
+    object-position: center center;
+}
+
+.media-02 .gallery-image {
+    object-position: center center;
+}
+
+.media-03 .gallery-image {
+    object-position: center center;
+}
+
+.media-04 .gallery-image {
+    object-position: center center;
+}
+
+.media-05 .gallery-image {
+    object-position: center center;
+}
+
+.media-08 .gallery-image {
+    object-position: center center;
+}
+
+.media-10 .gallery-image {
+    object-position: center center;
+}
+
+.media-11 .gallery-image {
+    object-position: center center;
+}
+
+
+/* =========================================================
+   VIDEOS
+========================================================= */
+
+.gallery-video {
+
+    display: block;
+
+    width: 100%;
+    height: 100%;
+
+    min-width: 0;
+    min-height: 0;
+
+    object-fit: cover;
+
+    object-position: center center;
+
+    border-radius: inherit;
+
+    /*
+       Smooth hover behavior for videos too.
+    */
+
+    transform: scale(1);
+
+    transition:
+        transform 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+
+    will-change: transform;
+}
+
+
+/* =========================================================
+   VIDEO HOVER
+========================================================= */
+
+.media-card:hover .gallery-video {
+
+    transform: scale(1.025);
+}
+
+
+/* =========================================================
+   06 — ROTATED VIDEO
+========================================================= */
+
+/*
+   IMPORTANT:
+
+   Only the VIDEO is rotated.
+   The GRID CARD is NOT rotated.
+
+   This keeps the grid geometry completely stable.
+
+   270deg = rotated clockwise into the required
+   horizontal orientation.
+
+   The scale compensates for the rotated aspect ratio
+   and allows controlled cropping.
+*/
+
+.media-06 .gallery-video {
+
+    position: absolute;
+
+    top: 50%;
+    left: 50%;
+
+    /*
+        Preserve the video's natural dimensions.
+    */
+
+    width: 100%;
+    height: auto;
+
+    max-width: none;
+    max-height: none;
+
+    object-fit: contain;
+
+    transform:
+        translate(-50%, -50%)
+        rotate(270deg);
+}
+
+
+/*
+   Do NOT apply the generic hover transform on top of
+   the 270deg rotation.
+
+   Otherwise the rotation can get replaced.
+*/
+
+.media-06:hover .gallery-video {
+    transform:
+        translate(-50%, -50%)
+        rotate(270deg);
+}
+
+
+/* =========================================================
+   06 / 07 — SAME HORIZONTAL SIZE
+========================================================= */
+
+/*
+   Both 06 and 07 occupy TWO grid columns.
+
+   Therefore their actual card dimensions are identical.
+
+   This rule is simply a safety net.
+*/
+
+.media-06,
+.media-07 {
+
+    min-width: 0;
+    min-height: 0;
+}
+
+
+/* =========================================================
+   VIDEO SOUND BUTTON
+========================================================= */
+
+.video-sound-button {
+
+    position: absolute;
+
+    right: 12px;
+    bottom: 12px;
+
+    width: 38px;
+    height: 38px;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    padding: 0;
+
+    border: 1px solid rgba(255, 255, 255, 0.25);
+
+    border-radius: 50%;
+
+    background: rgba(0, 0, 0, 0.58);
+
+    color: #ffffff;
+
+    font-size: 17px;
+
+    line-height: 1;
+
+    cursor: pointer;
+
+    z-index: 50;
+
+    backdrop-filter: blur(6px);
+    -webkit-backdrop-filter: blur(6px);
+
+    transition:
+        background 0.2s ease,
+        transform 0.2s ease,
+        border-color 0.2s ease;
+}
+
+
+.video-sound-button:hover {
+
+    background: rgba(0, 0, 0, 0.78);
+
+    border-color: rgba(255, 255, 255, 0.5);
+
+    transform: scale(1.08);
+}
+
+
+.video-sound-button:active {
+
+    transform: scale(0.94);
+}
+
+
+/* =========================================================
+   VIDEO CARD SAFETY
+========================================================= */
+
+.media-card video {
+
+    position: relative;
+
+    z-index: 1;
+}
+
+
+/*
+   Put the sound button above the video.
+*/
+
+.media-card .video-sound-button {
+
+    z-index: 100;
+}
+
+
+/* =========================================================
+   DESKTOP / LARGE LAPTOP
+========================================================= */
+
+@media (min-width: 1200px) {
+
+    .section-her-media {
+
+        /*
+           The collage automatically consumes the remaining
+           viewport height instead of forcing 740px.
+        */
+
+        height: 100vh;
+
+        padding-top: 30px;
+        padding-bottom: 30px;
+    }
+
+    .section-her-media .section-header {
+
+        margin-bottom: 24px;
+    }
+
+    .media-collage {
+
+        /*
+           The grid fills whatever vertical space remains
+           after the heading.
+
+           No overflow from a hard-coded 740px height.
+        */
+
+        height: auto;
+    }
+}
+
+
+/* =========================================================
+   SMALL LAPTOP / TABLET
+========================================================= */
+
+@media (min-width: 769px) and (max-width: 1199px) {
+
+    .section-her-media {
+
+        height: 100vh;
+
+        padding:
+            28px
+            2vw
+            28px;
+    }
+
+    .section-her-media .section-header {
+
+        margin-bottom: 20px;
+    }
+
+    .section-her-media .section-title {
+
+        font-size: clamp(46px, 5vw, 64px);
+    }
+
+    .section-her-media .section-subtitle {
+
+        font-size: 19px;
+    }
+
+    .media-collage {
+
+        column-gap: 8px;
+        row-gap: 8px;
+    }
+}
+
+
+/* =========================================================
+   MOBILE
+========================================================= */
+
+@media (max-width: 768px) {
+
+    .section-her-media {
+
+        height: auto;
+        min-height: 100vh;
+
+        padding:
+            55px
+            15px
+            70px;
+
+        overflow: visible;
+    }
+
+
+    .section-her-media .section-header {
+
+        margin-bottom: 25px;
+    }
+
+
+    .media-collage {
+
+        width: 100%;
+
+        display: grid;
+
+        grid-template-columns:
+            minmax(0, 1fr)
+            minmax(0, 1fr);
+
+        grid-template-areas:
+
+            "one one"
+
+            "two three"
+
+            "four four"
+
+            "five five"
+
+            "seven seven"
+
+            "six six"
+
+            "eight nine"
+
+            "ten eleven";
+
+        grid-template-rows: none;
+
+        gap: 8px;
+
+        height: auto;
+    }
+
+
+    .media-card {
+
+        height: 260px;
+    }
+
+
+    .media-01 {
+
+        height: 420px;
+    }
+
+
+    .media-04 {
+
+        height: 360px;
+    }
+
+
+    .media-05 {
+
+        height: 360px;
+    }
+
+
+    .media-06 {
+
+        height: 220px;
+    }
+
+
+    .media-07 {
+
+        height: 220px;
+    }
+
+
+    .media-08 {
+
+        height: 360px;
+    }
+
+
+    .media-09 {
+
+        height: 420px;
+    }
+}
+
+/* =========================================================
+   SECTION 04 — OUR PHOTOS & VIDEOS
+   SAME GRID SYSTEM AS SECTION 03
+========================================================= */
+
+#section-04 {
+    width: 100%;
+    height: 100vh;
+    min-height: 100vh;
+
+    box-sizing: border-box;
+
+    display: flex;
+    flex-direction: column;
+
+    /*
+       Use almost the complete viewport width.
+       This allows all 7 columns to spread evenly.
+    */
+    padding: 18px 1.2vw 18px;
+
+    overflow: hidden;
+}
+
+
+/* =========================================================
+   SECTION 04 HEADER
+========================================================= */
+
+#section-04 .section-header {
+
+    width: 100%;
+    max-width: 1470px;
+
+    margin: 0 auto 24px;
+
+    flex: 0 0 auto;
+}
+
+
+/* =========================================================
+   SECTION 04 TITLE
+========================================================= */
+
+#section-04 .section-title {
+
+    font-size: clamp(52px, 5.2vw, 82px);
+
+    line-height: 0.95;
+
+    font-weight: 500;
+
+    letter-spacing: -0.045em;
+}
+
+
+#section-04 .section-subtitle {
+
+    margin-top: 14px;
+
+    font-size: clamp(18px, 1.6vw, 24px);
+
+    line-height: 1.3;
+}
+
+
+/* =========================================================
+   MAIN COLLAGE
+   SAME STRUCTURE AS SECTION 03
+========================================================= */
+
+#section-04 .media-collage {
+
+    width: 100%;
+    max-width: 1470px;
+
+    margin: 0 auto;
+
+    flex: 1 1 auto;
+
+    min-height: 0;
+
+    display: grid;
+
+    /*
+       EXACTLY 7 EQUAL COLUMNS.
+
+       This is the important correction.
+
+       Every column gets the same width.
+    */
+
+    grid-template-columns:
+        minmax(0, 1fr)
+        minmax(0, 1fr)
+        minmax(0, 1fr)
+        minmax(0, 1fr)
+        minmax(0, 1fr)
+        minmax(0, 1fr)
+        minmax(0, 1fr);
+
+
+    /*
+       Slightly more height to the upper row.
+
+       This prevents the bottom row from becoming
+       visually too dominant while keeping the
+       overall composition balanced.
+    */
+
+    grid-template-rows:
+        1.08fr
+        0.92fr;
+
+
+    column-gap: 10px;
+    row-gap: 10px;
+
+
+    /*
+       EXACTLY THE SAME GRID LOGIC AS SECTION 03
+
+       TOP:
+
+       01 | 03 | 05 | 07 | 07 | 09 | 10
+
+       BOTTOM:
+
+       02 | 04 | 06 | 06 | 08 | 09 | 11
+
+
+       Therefore:
+
+       01 = 1 column
+       02 = 1 column
+       03 = 1 column
+       04 = 1 column
+       05 = 1 column
+       06 = 2 columns
+       07 = 2 columns
+       08 = 1 column
+       09 = 1 column × 2 rows
+       10 = 1 column
+       11 = 1 column
+    */
+
+    grid-template-areas:
+
+        "one three five seven seven nine ten"
+
+        "two four six   six   eight nine eleven";
+}
+
+
+/* =========================================================
+   GENERIC MEDIA CARD
+========================================================= */
+
+#section-04 .media-card {
+
+    position: relative;
+
+    width: 100%;
+    height: 100%;
+
+    min-width: 0;
+    min-height: 0;
+
+    overflow: hidden;
+
+    border-radius: 7px;
+
+    background: #080808;
+
+    box-sizing: border-box;
+}
+
+
+/* =========================================================
+   SLOT ASSIGNMENTS
+========================================================= */
+
+#section-04 .media-01 {
+    grid-area: one;
+}
+
+#section-04 .media-02 {
+    grid-area: two;
+}
+
+#section-04 .media-03 {
+    grid-area: three;
+}
+
+#section-04 .media-04 {
+    grid-area: four;
+}
+
+#section-04 .media-05 {
+    grid-area: five;
+}
+
+#section-04 .media-06 {
+    grid-area: six;
+}
+
+#section-04 .media-07 {
+    grid-area: seven;
+}
+
+#section-04 .media-08 {
+    grid-area: eight;
+}
+
+#section-04 .media-09 {
+    grid-area: nine;
+}
+
+#section-04 .media-10 {
+    grid-area: ten;
+}
+
+#section-04 .media-11 {
+    grid-area: eleven;
+}
+
+
+/* =========================================================
+   MEDIA CONTENT
+========================================================= */
+
+#section-04 .media-content {
+
+    position: relative;
+
+    width: 100%;
+    height: 100%;
+
+    min-width: 0;
+    min-height: 0;
+
+    overflow: hidden;
+
+    border-radius: inherit;
+
+    isolation: isolate;
+}
+
+
+/* =========================================================
+   IMAGES
+========================================================= */
+
+#section-04 .gallery-image {
+
+    display: block;
+
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+
+    object-position: center center;
+
+    border-radius: inherit;
+
+    cursor: zoom-in;
+
+    transform: scale(1);
+
+    transition:
+        transform 0.35s cubic-bezier(0.22, 1, 0.36, 1),
+        opacity 0.35s ease;
+
+    will-change: transform;
+}
+
+
+/* =========================================================
+   PHOTO HOVER POP / ZOOM
+========================================================= */
+
+#section-04 .media-card:hover .gallery-image {
+
+    transform: scale(1.06);
+
+    opacity: 0.94;
+}
+
+
+/* =========================================================
+   INDIVIDUAL PHOTO POSITIONING
+========================================================= */
+
+#section-04 .media-01 .gallery-image {
+    object-position: center center;
+}
+
+#section-04 .media-02 .gallery-image {
+    object-position: center center;
+}
+
+#section-04 .media-03 .gallery-image {
+    object-position: center center;
+}
+
+#section-04 .media-04 .gallery-image {
+    object-position: center center;
+}
+
+#section-04 .media-05 .gallery-image {
+    object-position: center center;
+}
+
+#section-04 .media-08 .gallery-image {
+    object-position: center center;
+}
+
+#section-04 .media-10 .gallery-image {
+    object-position: center center;
+}
+
+#section-04 .media-11 .gallery-image {
+    object-position: center center;
+}
+
+
+/* =========================================================
+   VIDEOS — BASE
+========================================================= */
+
+#section-04 .gallery-video {
+
+    display: block;
+
+    width: 100%;
+    height: 100%;
+
+    min-width: 0;
+    min-height: 0;
+
+    border-radius: inherit;
+
+    object-position: center center;
+
+    transform: scale(1);
+
+    transition:
+        transform 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+
+    will-change: transform;
+}
+
+
+/* =========================================================
+   VIDEO 07
+   NORMAL HORIZONTAL VIDEO
+========================================================= */
+
+#section-04 .media-07 .gallery-video {
+
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+
+    transform: scale(1);
+}
+
+
+#section-04 .media-07:hover .gallery-video {
+
+    transform: scale(1.035);
+}
+
+
+/* =========================================================
+   VIDEO 06 — FILL GRID PROPERLY
+========================================================= */
+
+#section-04 .media-06 .video-container {
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    position: relative;
+}
+
+#section-04 .media-06 .gallery-video {
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+    object-position: center center;
+
+    display: block;
+
+    transform: none;
+}
+
+
+/* HOVER */
+#section-04 .media-06:hover .gallery-video {
+    transform: scale(1.025);
+}
+
+/* =========================================================
+   VIDEO 09
+   SHIFT INTERNAL VIDEO SLIGHTLY TO THE RIGHT
+========================================================= */
+
+#section-04 .media-09 .gallery-video {
+
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+
+    /*
+       Move the actual video framing slightly
+       toward the user's RIGHT side.
+    */
+    object-position: 38% center;
+
+    transform: scale(1);
+}
+
+
+#section-04 .media-09:hover .gallery-video {
+
+    transform: scale(1.035);
+
+    object-position: 40% center;
+}
+
+
+/* =========================================================
+   VIDEO SOUND BUTTON
+========================================================= */
+
+#section-04 .video-sound-button {
+
+    position: absolute;
+
+    right: 12px;
+    bottom: 12px;
+
+    width: 38px;
+    height: 38px;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    padding: 0;
+
+    border: 1px solid rgba(255, 255, 255, 0.25);
+
+    border-radius: 50%;
+
+    background: rgba(0, 0, 0, 0.58);
+
+    color: #ffffff;
+
+    font-size: 17px;
+
+    line-height: 1;
+
+    cursor: pointer;
+
+    z-index: 100;
+
+    backdrop-filter: blur(6px);
+    -webkit-backdrop-filter: blur(6px);
+
+    transition:
+        background 0.2s ease,
+        transform 0.2s ease,
+        border-color 0.2s ease;
+}
+
+
+#section-04 .video-sound-button:hover {
+
+    background: rgba(0, 0, 0, 0.78);
+
+    border-color: rgba(255, 255, 255, 0.5);
+
+    transform: scale(1.08);
+}
+
+
+#section-04 .video-sound-button:active {
+
+    transform: scale(0.94);
+}
+
+
+/* =========================================================
+   VIDEO LAYERING
+========================================================= */
+
+#section-04 .media-card video {
+
+    position: relative;
+
+    z-index: 1;
+}
+
+
+#section-04 .media-card .video-sound-button {
+
+    z-index: 100;
+}
+
+
+/* =========================================================
+   LARGE DESKTOP
+========================================================= */
+
+@media (min-width: 1400px) {
+
+    #section-04 {
+
+        padding-left: 1vw;
+        padding-right: 1vw;
+
+        padding-top: 18px;
+        padding-bottom: 18px;
+    }
+
+
+    #section-04 .media-collage {
+
+        width: 100%;
+        max-width: 1470px;
+
+        column-gap: 10px;
+        row-gap: 10px;
+
+        grid-template-rows:
+            1.08fr
+            0.92fr;
+    }
+}
+
+
+/* =========================================================
+   LAPTOP / TABLET
+========================================================= */
+
+@media (min-width: 769px) and (max-width: 1199px) {
+
+    #section-04 {
+
+        height: 100vh;
+        min-height: 100vh;
+
+        padding:
+            28px
+            2vw
+            28px;
+    }
+
+
+    #section-04 .section-header {
+
+        margin-bottom: 20px;
+    }
+
+
+    #section-04 .section-title {
+
+        font-size: clamp(46px, 5vw, 64px);
+    }
+
+
+    #section-04 .section-subtitle {
+
+        font-size: 19px;
+    }
+
+
+    #section-04 .media-collage {
+
+        width: 100%;
+        max-width: none;
+
+        column-gap: 8px;
+        row-gap: 8px;
+
+        grid-template-rows:
+            1.08fr
+            0.92fr;
+    }
+}
+
+
+/* =========================================================
+   MOBILE
+========================================================= */
+
+@media (max-width: 768px) {
+
+    #section-04 {
+
+        height: auto;
+        min-height: 100vh;
+
+        padding:
+            55px
+            15px
+            70px;
+
+        overflow: visible;
+    }
+
+
+    #section-04 .section-header {
+
+        margin-bottom: 25px;
+    }
+
+
+    /*
+       Mobile gets its own simple 2-column layout.
+    */
+
+    #section-04 .media-collage {
+
+        width: 100%;
+
+        display: grid;
+
+        grid-template-columns:
+            minmax(0, 1fr)
+            minmax(0, 1fr);
+
+        grid-template-areas:
+
+            "one one"
+
+            "two three"
+
+            "four four"
+
+            "five five"
+
+            "seven seven"
+
+            "six six"
+
+            "eight nine"
+
+            "ten eleven";
+
+        grid-template-rows: none;
+
+        gap: 8px;
+
+        height: auto;
+    }
+
+
+    #section-04 .media-card {
+
+        height: 260px;
+    }
+
+
+    #section-04 .media-01 {
+
+        height: 420px;
+    }
+
+
+    #section-04 .media-04 {
+
+        height: 360px;
+    }
+
+
+    #section-04 .media-05 {
+
+        height: 360px;
+    }
+
+
+    #section-04 .media-06 {
+
+        height: 220px;
+    }
+
+
+    #section-04 .media-07 {
+
+        height: 220px;
+    }
+
+
+    #section-04 .media-08 {
+
+        height: 360px;
+    }
+
+
+    #section-04 .media-09 {
+
+        height: 420px;
+    }
+}
+
+
+/* =========================================================
+   FIX VIDEO 06 — FINAL OVERRIDE
+========================================================= */
+
+#section-04 .media-06 .video-container {
+    position: relative !important;
+    width: 100% !important;
+    height: 100% !important;
+    overflow: hidden !important;
+}
+
+#section-04 .media-06 .gallery-video {
+    position: absolute !important;
+
+    top: 0 !important;
+    left: 0 !important;
+
+    width: 100% !important;
+    height: 100% !important;
+
+    max-width: none !important;
+    max-height: none !important;
+
+    object-fit: cover !important;
+    object-position: center center !important;
+
+    transform: none !important;
+}
+
+/* =========================================================
+   SECTION 09 — HAPPY BIRTHDAY
+========================================================= */
+
+#section-09 {
+    position: relative;
+
+    width: 100%;
+    min-height: 100vh;
+
+    overflow: hidden;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    box-sizing: border-box;
+
+    background:
+        radial-gradient(
+            circle at 50% 70%,
+            rgba(123, 38, 180, 0.18),
+            transparent 42%
+        ),
+        linear-gradient(
+            180deg,
+            #05030d 0%,
+            #090515 55%,
+            #03020a 100%
+        );
+
+    color: #ffffff;
+}
+
+
+/* =========================================================
+   BACKGROUND GLOW
+========================================================= */
+
+#section-09 .birthday-glow {
+    position: absolute;
+
+    border-radius: 50%;
+
+    pointer-events: none;
+
+    filter: blur(80px);
+
+    opacity: 0.35;
+}
+
+
+#section-09 .birthday-glow-1 {
+    width: 300px;
+    height: 300px;
+
+    left: -100px;
+    bottom: 5%;
+
+    background: rgba(213, 55, 174, 0.35);
+}
+
+
+#section-09 .birthday-glow-2 {
+    width: 260px;
+    height: 260px;
+
+    right: -80px;
+    top: 20%;
+
+    background: rgba(116, 70, 255, 0.3);
+}
+
+
+/* =========================================================
+   STARS
+========================================================= */
+
+#section-09 .birthday-stars span {
+    position: absolute;
+
+    width: 4px;
+    height: 4px;
+
+    border-radius: 50%;
+
+    background: #ffffff;
+
+    opacity: 0.45;
+
+    animation: birthdayTwinkle 3s ease-in-out infinite;
+}
+
+
+#section-09 .birthday-stars span:nth-child(1) {
+    top: 15%;
+    left: 18%;
+}
+
+#section-09 .birthday-stars span:nth-child(2) {
+    top: 23%;
+    left: 72%;
+
+    animation-delay: 0.8s;
+}
+
+#section-09 .birthday-stars span:nth-child(3) {
+    top: 42%;
+    left: 12%;
+
+    animation-delay: 1.4s;
+}
+
+#section-09 .birthday-stars span:nth-child(4) {
+    top: 48%;
+    right: 17%;
+
+    animation-delay: 2s;
+}
+
+#section-09 .birthday-stars span:nth-child(5) {
+    top: 67%;
+    left: 22%;
+
+    animation-delay: 0.5s;
+}
+
+#section-09 .birthday-stars span:nth-child(6) {
+    top: 72%;
+    right: 28%;
+
+    animation-delay: 1.2s;
+}
+
+#section-09 .birthday-stars span:nth-child(7) {
+    top: 31%;
+    left: 87%;
+
+    animation-delay: 2.2s;
+}
+
+#section-09 .birthday-stars span:nth-child(8) {
+    top: 82%;
+    left: 76%;
+
+    animation-delay: 1.7s;
+}
+
+
+@keyframes birthdayTwinkle {
+
+    0%,
+    100% {
+        opacity: 0.2;
+        transform: scale(0.7);
+    }
+
+    50% {
+        opacity: 0.9;
+        transform: scale(1.4);
+    }
+}
+
+
+/* =========================================================
+   TOP MUSIC BUTTON
+========================================================= */
+
+#section-09 .birthday-music-button {
+
+    position: absolute;
+
+    top: 32px;
+    left: 32px;
+
+    padding: 11px 20px;
+
+    border: 1px solid rgba(210, 100, 255, 0.35);
+
+    border-radius: 30px;
+
+    background: rgba(20, 10, 35, 0.45);
+
+    color: #ffffff;
+
+    font-size: 14px;
+
+    cursor: pointer;
+
+    backdrop-filter: blur(10px);
+
+    transition:
+        border-color 0.25s ease,
+        background 0.25s ease,
+        transform 0.25s ease;
+}
+
+
+#section-09 .birthday-music-button:hover {
+
+    border-color: rgba(240, 100, 210, 0.8);
+
+    background: rgba(40, 15, 55, 0.65);
+
+    transform: translateY(-2px);
+}
+
+
+/* =========================================================
+   HEART TOP RIGHT
+========================================================= */
+
+#section-09 .birthday-heart {
+
+    position: absolute;
+
+    top: 28px;
+    right: 32px;
+
+    width: 52px;
+    height: 52px;
+
+    border: 1px solid rgba(255, 90, 200, 0.55);
+
+    border-radius: 50%;
+
+    background: rgba(20, 5, 30, 0.35);
+
+    color: #ff72c7;
+
+    font-size: 27px;
+
+    cursor: pointer;
+
+    transition:
+        transform 0.25s ease,
+        background 0.25s ease;
+}
+
+
+#section-09 .birthday-heart:hover {
+
+    transform: scale(1.1);
+
+    background: rgba(255, 60, 180, 0.12);
+}
+
+
+/* =========================================================
+   BALLOON
+========================================================= */
+
+#section-09 .birthday-balloon {
+
+    position: absolute;
+
+    left: 11%;
+    top: 21%;
+
+    animation: balloonFloat 4s ease-in-out infinite;
+
+    pointer-events: none;
+}
+
+
+#section-09 .balloon-body {
+
+    width: 85px;
+    height: 110px;
+
+    border-radius: 50% 50% 45% 45%;
+
+    background:
+        radial-gradient(
+            circle at 35% 25%,
+            rgba(255,255,255,0.45),
+            transparent 15%
+        ),
+        linear-gradient(
+            135deg,
+            #7b45d8,
+            #21134e
+        );
+
+    box-shadow:
+        0 0 30px rgba(151, 69, 255, 0.35);
+}
+
+
+#section-09 .balloon-string {
+
+    width: 1px;
+    height: 100px;
+
+    margin-left: 42px;
+
+    background:
+        linear-gradient(
+            to bottom,
+            rgba(190, 100, 255, 0.8),
+            transparent
+        );
+}
+
+
+@keyframes balloonFloat {
+
+    0%,
+    100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-15px);
+    }
+}
+
+
+/* =========================================================
+   MAIN CONTENT
+========================================================= */
+
+#section-09 .birthday-content {
+
+    position: relative;
+
+    z-index: 5;
+
+    width: min(900px, 90%);
+
+    text-align: center;
+}
+
+
+/* =========================================================
+   EYEBROW
+========================================================= */
+
+#section-09 .birthday-eyebrow {
+
+    margin: 0 0 25px;
+
+    color: #d994ff;
+
+    font-size: 15px;
+
+    font-weight: 500;
+
+    letter-spacing: 5px;
+}
+
+
+/* =========================================================
+   SMALL HEART
+========================================================= */
+
+#section-09 .birthday-small-heart {
+
+    margin-bottom: 15px;
+
+    color: #ff6fc7;
+
+    font-size: 30px;
+
+    animation: smallHeartPulse 2.5s ease-in-out infinite;
+}
+
+
+@keyframes smallHeartPulse {
+
+    0%,
+    100% {
+        transform: scale(1);
+        opacity: 0.75;
+    }
+
+    50% {
+        transform: scale(1.15);
+        opacity: 1;
+    }
+}
+
+
+/* =========================================================
+   TITLE
+========================================================= */
+
+#section-09 .birthday-title {
+
+    margin: 0;
+
+    line-height: 0.95;
+
+    font-size: clamp(70px, 9vw, 145px);
+
+    font-weight: 500;
+
+    letter-spacing: 8px;
+}
+
+
+#section-09 .birthday-title span {
+
+    display: block;
+
+    color: #ffffff;
+}
+
+
+#section-09 .birthday-title strong {
+
+    display: block;
+
+    font-weight: 700;
+
+    background:
+        linear-gradient(
+            90deg,
+            #ff76bd,
+            #bd63ff,
+            #7868ff
+        );
+
+    -webkit-background-clip: text;
+    background-clip: text;
+
+    color: transparent;
+}
+
+
+/* =========================================================
+   NAME
+========================================================= */
+
+#section-09 .birthday-name {
+
+    margin-top: 25px;
+
+    font-family: "Brush Script MT", "Segoe Script", cursive;
+
+    font-size: clamp(70px, 8vw, 120px);
+
+    color: #ff73c8;
+
+    line-height: 1;
+
+    text-shadow:
+        0 0 25px rgba(255, 80, 190, 0.25);
+}
+
+
+#section-09 .birthday-name span {
+
+    font-family: Arial, sans-serif;
+
+    font-size: 35px;
+
+    vertical-align: middle;
+}
+
+
+/* =========================================================
+   SHORT MESSAGE
+========================================================= */
+
+#section-09 .birthday-short-message {
+
+    margin: 28px auto 0;
+
+    max-width: 700px;
+
+    color: rgba(255,255,255,0.78);
+
+    font-size: 17px;
+
+    line-height: 1.8;
+}
+
+
+/* =========================================================
+   NOTE BUTTON
+========================================================= */
+
+#section-09 .birthday-note-button {
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    gap: 14px;
+
+    width: 360px;
+    max-width: 90%;
+
+    margin: 42px auto 0;
+
+    padding: 17px 28px;
+
+    border: 0;
+
+    border-radius: 40px;
+
+    background:
+        linear-gradient(
+            100deg,
+            #ff6fac,
+            #a94ce7,
+            #6657df
+        );
+
+    color: #ffffff;
+
+    font-size: 18px;
+
+    cursor: pointer;
+
+    box-shadow:
+        0 0 35px rgba(207, 70, 220, 0.25);
+
+    transition:
+        transform 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+
+#section-09 .birthday-note-button:hover {
+
+    transform: translateY(-4px);
+
+    box-shadow:
+        0 10px 40px rgba(207, 70, 220, 0.4);
+}
+
+
+#section-09 .note-icon {
+
+    font-size: 21px;
+}
+
+
+/* =========================================================
+   CLICK TEXT
+========================================================= */
+
+#section-09 .birthday-click-text {
+
+    margin-top: 18px;
+
+    color: rgba(255,255,255,0.55);
+
+    font-size: 14px;
+}
+
+
+#section-09 .birthday-click-text span {
+
+    display: block;
+
+    margin-top: 6px;
+
+    font-size: 20px;
+
+    animation: arrowDown 1.5s ease-in-out infinite;
+}
+
+
+@keyframes arrowDown {
+
+    0%,
+    100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(5px);
+    }
+}
+
+
+/* =========================================================
+   PAPER PLANE
+========================================================= */
+
+#section-09 .birthday-plane {
+
+    position: absolute;
+
+    right: 10%;
+    bottom: 18%;
+
+    color: #d267ff;
+
+    font-size: 42px;
+
+    transform: rotate(-30deg);
+
+    opacity: 0.8;
+
+    animation: planeFloat 4s ease-in-out infinite;
+}
+
+
+@keyframes planeFloat {
+
+    0%,
+    100% {
+        transform:
+            translate(0, 0)
+            rotate(-30deg);
+    }
+
+    50% {
+        transform:
+            translate(-20px, -15px)
+            rotate(-25deg);
+    }
+}
+
+
+/* =========================================================
+   FOOTER
+========================================================= */
+
+#section-09 .birthday-footer {
+
+    position: absolute;
+
+    bottom: 25px;
+
+    left: 0;
+    right: 0;
+
+    text-align: center;
+
+    color: rgba(255,255,255,0.45);
+
+    font-size: 14px;
+}
+
+
+#section-09 .birthday-footer span {
+
+    color: #ff6fbd;
+}
+
+
+/* =========================================================
+   NOTE POPUP OVERLAY
+========================================================= */
+
+#section-09 .birthday-note-overlay {
+
+    position: fixed;
+
+    inset: 0;
+
+    z-index: 9999;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    padding: 25px;
+
+    background: rgba(2, 1, 8, 0.82);
+
+    backdrop-filter: blur(12px);
+
+    opacity: 0;
+
+    visibility: hidden;
+
+    pointer-events: none;
+
+    transition:
+        opacity 0.35s ease,
+        visibility 0.35s ease;
+}
+
+
+#section-09 .birthday-note-overlay.active {
+
+    opacity: 1;
+
+    visibility: visible;
+
+    pointer-events: auto;
+}
+
+
+/* =========================================================
+   NOTE MODAL
+========================================================= */
+
+#section-09 .birthday-note-modal {
+
+    position: relative;
+
+    width: min(650px, 100%);
+
+    max-height: 82vh;
+
+    overflow-y: auto;
+
+    padding: 50px 55px;
+
+    box-sizing: border-box;
+
+    border: 1px solid rgba(222, 116, 255, 0.28);
+
+    border-radius: 22px;
+
+    background:
+        linear-gradient(
+            145deg,
+            rgba(25, 10, 38, 0.96),
+            rgba(7, 4, 17, 0.98)
+        );
+
+    box-shadow:
+        0 25px 100px rgba(0,0,0,0.65),
+        0 0 60px rgba(164, 65, 210, 0.12);
+
+    transform:
+        translateY(30px)
+        scale(0.96);
+
+    transition:
+        transform 0.4s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+
+#section-09 .birthday-note-overlay.active
+.birthday-note-modal {
+
+    transform:
+        translateY(0)
+        scale(1);
+}
+
+
+/* =========================================================
+   CLOSE BUTTON
+========================================================= */
+
+#section-09 .birthday-note-close {
+
+    position: absolute;
+
+    top: 18px;
+    right: 22px;
+
+    width: 40px;
+    height: 40px;
+
+    border: 0;
+
+    background: transparent;
+
+    color: rgba(255,255,255,0.7);
+
+    font-size: 30px;
+
+    cursor: pointer;
+
+    transition:
+        color 0.2s ease,
+        transform 0.2s ease;
+}
+
+
+#section-09 .birthday-note-close:hover {
+
+    color: #ffffff;
+
+    transform: rotate(90deg);
+}
+
+
+/* =========================================================
+   NOTE CONTENT
+========================================================= */
+
+#section-09 .birthday-note-icon {
+
+    color: #ff70c5;
+
+    font-size: 32px;
+
+    text-align: center;
+}
+
+
+#section-09 .birthday-note-label {
+
+    margin: 15px 0 8px;
+
+    text-align: center;
+
+    color: #d08cff;
+
+    font-size: 12px;
+
+    letter-spacing: 4px;
+}
+
+
+#section-09 .birthday-note-modal h2 {
+
+    margin: 0;
+
+    text-align: center;
+
+    color: #ffffff;
+
+    font-size: 36px;
+
+    font-weight: 500;
+}
+
+
+#section-09 .birthday-note-line {
+
+    width: 55px;
+    height: 2px;
+
+    margin: 25px auto 30px;
+
+    background:
+        linear-gradient(
+            90deg,
+            #ff71bb,
+            #9d5fff
+        );
+}
+
+
+#section-09 .birthday-note-text {
+
+    color: rgba(255,255,255,0.78);
+
+    font-size: 16px;
+
+    line-height: 1.8;
+}
+
+
+#section-09 .birthday-note-text p {
+
+    margin: 0 0 18px;
+}
+
+
+#section-09 .birthday-note-text strong {
+
+    color: #ffffff;
+
+    font-weight: 500;
+}
+
+
+#section-09 .birthday-note-text .birthday-final-line {
+
+    margin-top: 30px;
+
+    color: #ff78c9;
+
+    font-size: 20px;
+
+    font-weight: 500;
+
+    text-align: center;
+}
+
+
+/* =========================================================
+   MOBILE
+========================================================= */
+
+@media (max-width: 768px) {
+
+    #section-09 {
+
+        min-height: 100svh;
+
+        padding: 80px 20px 70px;
+    }
+
+
+    #section-09 .birthday-music-button {
+
+        top: 18px;
+        left: 18px;
+
+        font-size: 12px;
+    }
+
+
+    #section-09 .birthday-heart {
+
+        top: 15px;
+        right: 18px;
+
+        width: 44px;
+        height: 44px;
+    }
+
+
+    #section-09 .birthday-balloon {
+
+        left: 6%;
+        top: 15%;
+
+        transform: scale(0.65);
+    }
+
+
+    #section-09 .birthday-eyebrow {
+
+        font-size: 10px;
+
+        letter-spacing: 3px;
+
+        margin-bottom: 20px;
+    }
+
+
+    #section-09 .birthday-title {
+
+        font-size: clamp(52px, 15vw, 80px);
+
+        letter-spacing: 4px;
+    }
+
+
+    #section-09 .birthday-name {
+
+        font-size: 70px;
+    }
+
+
+    #section-09 .birthday-short-message {
+
+        font-size: 14px;
+
+        line-height: 1.7;
+    }
+
+
+    #section-09 .birthday-note-button {
+
+        width: 320px;
+
+        margin-top: 32px;
+
+        font-size: 16px;
+    }
+
+
+    #section-09 .birthday-plane {
+
+        right: 7%;
+        bottom: 15%;
+
+        font-size: 30px;
+    }
+
+
+    #section-09 .birthday-note-modal {
+
+        padding: 45px 25px 30px;
+
+        max-height: 85vh;
+
+        border-radius: 18px;
+    }
+
+
+    #section-09 .birthday-note-modal h2 {
+
+        font-size: 28px;
+    }
+
+
+    #section-09 .birthday-note-text {
+
+        font-size: 15px;
+
+        line-height: 1.7;
+    }
+
+}
